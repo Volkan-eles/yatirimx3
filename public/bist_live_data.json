@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-29T16:09:50.067250",
+  "last_update": "2026-11-29T22:51:17.019464",
   "source": "Yahoo Finance (yfinance)",
   "total_stocks": 498,
   "successful": 498,
@@ -1755,7 +1755,7 @@
       "debtToEquity": 74.769,
       "currentRatio": 0.546,
       "quickRatio": 0.36,
-      "eps": -0.67,
+      "eps": -0.64,
       "forwardEps": 4.18,
       "bookValue": 30.794,
       "dividendRate": null,
@@ -2140,10 +2140,10 @@
       "dividendYield": 0.0,
       "exDividendDate": 1701129600,
       "payoutRatio": 0.0,
-      "targetHighPrice": 61.655174,
-      "targetLowPrice": 44.858578,
-      "targetMeanPrice": 51.785267,
-      "targetMedianPrice": 51.633038,
+      "targetHighPrice": 61.705357,
+      "targetLowPrice": 44.89509,
+      "targetMeanPrice": 51.827415,
+      "targetMedianPrice": 51.675064,
       "recommendationMean": null,
       "recommendationKey": "none",
       "numberOfAnalystOpinions": 6,
@@ -5164,10 +5164,10 @@
       "dividendYield": 1.25,
       "exDividendDate": 1790035200,
       "payoutRatio": 0.0866,
-      "targetHighPrice": 504.38858,
-      "targetLowPrice": 371.424,
-      "targetMeanPrice": 428.02332,
-      "targetMedianPrice": 428.41675,
+      "targetHighPrice": 504.5922,
+      "targetLowPrice": 371.57394,
+      "targetMeanPrice": 428.1961,
+      "targetMedianPrice": 428.5897,
       "recommendationMean": null,
       "recommendationKey": "none",
       "numberOfAnalystOpinions": 11,
@@ -7576,7 +7576,7 @@
       "previousClose": 102.5,
       "open": 102.4,
       "dayLow": 102.2,
-      "dayHigh": 106.9,
+      "dayHigh": 107.0,
       "fiftyTwoWeekLow": 86.05,
       "fiftyTwoWeekHigh": 119.9,
       "fiftyDayAverage": 103.19,
@@ -8709,7 +8709,7 @@
       "changeRate": -0.7,
       "previousClose": 11.5,
       "open": 11.5,
-      "dayLow": 11.31,
+      "dayLow": 11.3,
       "dayHigh": 11.73,
       "fiftyTwoWeekLow": 9.26,
       "fiftyTwoWeekHigh": 13.28,
@@ -10410,7 +10410,7 @@
       "changeRate": 0.07,
       "previousClose": 70.0,
       "open": 70.75,
-      "dayLow": 67.85,
+      "dayLow": 67.6,
       "dayHigh": 70.75,
       "fiftyTwoWeekLow": 63.1,
       "fiftyTwoWeekHigh": 104.0,
@@ -16836,7 +16836,7 @@
       "changeRate": -2.29,
       "previousClose": 15.71,
       "open": 15.65,
-      "dayLow": 15.24,
+      "dayLow": 15.23,
       "dayHigh": 15.96,
       "fiftyTwoWeekLow": 8.93,
       "fiftyTwoWeekHigh": 19.21,
@@ -18368,7 +18368,7 @@
       "country": "Turkey",
       "phone": "90 546 527 46 69",
       "description": "Balatacilar Balatacilik Sanayi Ve Ticaret A.S. provides automotive parts in Turkey. It manufactures, imports, and sells drums, brakes, and clutch linings. The company was incorporated in 1988 and is headquartered in Izmir, Turkey.",
-      "pe": 22.273972,
+      "pe": 24.148514,
       "forwardPE": null,
       "priceToBook": 18.066666,
       "pegRatio": null,
@@ -18387,7 +18387,7 @@
       "debtToEquity": null,
       "currentRatio": 1.29,
       "quickRatio": 0.725,
-      "eps": 2.19,
+      "eps": 2.02,
       "forwardEps": null,
       "bookValue": 2.7,
       "dividendRate": null,
@@ -22506,7 +22506,7 @@
       "changeRate": -4.0,
       "previousClose": 31.52,
       "open": 31.1,
-      "dayLow": 29.68,
+      "dayLow": 29.62,
       "dayHigh": 31.74,
       "fiftyTwoWeekLow": 19.16,
       "fiftyTwoWeekHigh": 139.0,
@@ -24018,7 +24018,7 @@
       "changeRate": -1.79,
       "previousClose": 15.08,
       "open": 15.04,
-      "dayLow": 14.48,
+      "dayLow": 14.47,
       "dayHigh": 15.04,
       "fiftyTwoWeekLow": 13.06,
       "fiftyTwoWeekHigh": 46.88,
@@ -24585,7 +24585,7 @@
       "changeRate": -3.45,
       "previousClose": 30.72,
       "open": 30.6,
-      "dayLow": 29.1,
+      "dayLow": 29.08,
       "dayHigh": 30.8,
       "fiftyTwoWeekLow": 19.19,
       "fiftyTwoWeekHigh": 73.0,
@@ -28360,10 +28360,10 @@
       "symbol": "DESA.IS",
       "name": "Desa Deri Sanayi ve Ticaret A.S.",
       "shortName": "DESA DERI",
-      "price": 7.16,
+      "price": 7.06,
       "change": 0.11,
       "changeRate": 1.56,
-      "previousClose": 7.05,
+      "previousClose": 6.96,
       "open": 7.05,
       "dayLow": 6.91,
       "dayHigh": 7.2,
@@ -28421,123 +28421,123 @@
       "beta": 0.387,
       "historicalData": [
         {
-          "Close": 8.13906192779541,
+          "Close": 8.029891967773438,
           "Volume": 3021431
         },
         {
-          "Close": 7.852613925933838,
+          "Close": 7.747285842895508,
           "Volume": 1231792
         },
         {
-          "Close": 8.129183769226074,
+          "Close": 8.020146369934082,
           "Volume": 893248
         },
         {
-          "Close": 7.902001857757568,
+          "Close": 7.796011447906494,
           "Volume": 576041
         },
         {
-          "Close": 7.625431537628174,
+          "Close": 7.523150444030762,
           "Volume": 833077
         },
         {
-          "Close": 7.971144199371338,
+          "Close": 7.864226341247559,
           "Volume": 1398769
         },
         {
-          "Close": 7.832859039306641,
+          "Close": 7.7277960777282715,
           "Volume": 1111948
         },
         {
-          "Close": 7.694574356079102,
+          "Close": 7.591365814208984,
           "Volume": 858472
         },
         {
-          "Close": 7.743961811065674,
+          "Close": 7.6400909423828125,
           "Volume": 447992
         },
         {
-          "Close": 7.670000076293945,
+          "Close": 7.567121505737305,
           "Volume": 943298
         },
         {
-          "Close": 7.920000076293945,
+          "Close": 7.813767910003662,
           "Volume": 1178678
         },
         {
-          "Close": 7.880000114440918,
+          "Close": 7.7743048667907715,
           "Volume": 1070798
         },
         {
-          "Close": 8.079999923706055,
+          "Close": 7.971621990203857,
           "Volume": 1299121
         },
         {
-          "Close": 8.210000038146973,
+          "Close": 8.099878311157227,
           "Volume": 876731
         },
         {
-          "Close": 8.15999984741211,
+          "Close": 8.050548553466797,
           "Volume": 535005
         },
         {
-          "Close": 7.889999866485596,
+          "Close": 7.784170150756836,
           "Volume": 4299263
         },
         {
-          "Close": 7.989999771118164,
+          "Close": 7.882828712463379,
           "Volume": 2599158
         },
         {
-          "Close": 7.800000190734863,
+          "Close": 7.695377826690674,
           "Volume": 892873
         },
         {
-          "Close": 7.849999904632568,
+          "Close": 7.744706630706787,
           "Volume": 975059
         },
         {
-          "Close": 7.789999961853027,
+          "Close": 7.685511589050293,
           "Volume": 1349795
         },
         {
-          "Close": 7.75,
+          "Close": 7.646048069000244,
           "Volume": 1360019
         },
         {
-          "Close": 7.730000019073486,
+          "Close": 7.626316547393799,
           "Volume": 975066
         },
         {
-          "Close": 7.539999961853027,
+          "Close": 7.4388651847839355,
           "Volume": 827583
         },
         {
-          "Close": 7.53000020980835,
+          "Close": 7.428999423980713,
           "Volume": 530069
         },
         {
-          "Close": 7.340000152587891,
+          "Close": 7.241547584533691,
           "Volume": 945193
         },
         {
-          "Close": 7.190000057220459,
+          "Close": 7.093559741973877,
           "Volume": 862963
         },
         {
-          "Close": 7.159999847412109,
+          "Close": 7.063961982727051,
           "Volume": 1161690
         },
         {
-          "Close": 6.940000057220459,
+          "Close": 6.846912860870361,
           "Volume": 969825
         },
         {
-          "Close": 7.050000190734863,
+          "Close": 6.955437660217285,
           "Volume": 786322
         },
         {
-          "Close": 7.159999847412109,
+          "Close": 7.063961982727051,
           "Volume": 921995
         }
       ],
@@ -31011,7 +31011,7 @@
       "changeRate": -1.58,
       "previousClose": 13.91,
       "open": 13.71,
-      "dayLow": 13.66,
+      "dayLow": 13.65,
       "dayHigh": 14.01,
       "fiftyTwoWeekLow": 12.45,
       "fiftyTwoWeekHigh": 32.5,
@@ -31956,7 +31956,7 @@
       "changeRate": -1.84,
       "previousClose": 141.6,
       "open": 140.7,
-      "dayLow": 133.4,
+      "dayLow": 133.3,
       "dayHigh": 143.5,
       "fiftyTwoWeekLow": 132.2,
       "fiftyTwoWeekHigh": 426.75,
@@ -32335,7 +32335,7 @@
       "previousClose": 21.2,
       "open": 21.2,
       "dayLow": 20.5,
-      "dayHigh": 21.44,
+      "dayHigh": 21.46,
       "fiftyTwoWeekLow": 20.06,
       "fiftyTwoWeekHigh": 44.6,
       "fiftyDayAverage": 25.29,
@@ -34036,7 +34036,7 @@
       "previousClose": 15.8,
       "open": 15.8,
       "dayLow": 15.62,
-      "dayHigh": 17.31,
+      "dayHigh": 17.34,
       "fiftyTwoWeekLow": 14.94,
       "fiftyTwoWeekHigh": 44.7,
       "fiftyDayAverage": 18.36,
@@ -38193,7 +38193,7 @@
       "changeRate": -1.86,
       "previousClose": 2.15,
       "open": 2.15,
-      "dayLow": 2.07,
+      "dayLow": 2.06,
       "dayHigh": 2.17,
       "fiftyTwoWeekLow": 1.91,
       "fiftyTwoWeekHigh": 3.89,
@@ -38383,7 +38383,7 @@
       "previousClose": 201.3,
       "open": 201.6,
       "dayLow": 199.0,
-      "dayHigh": 207.6,
+      "dayHigh": 207.9,
       "fiftyTwoWeekLow": 181.5,
       "fiftyTwoWeekHigh": 350.75,
       "fiftyDayAverage": 230.38,
@@ -45232,10 +45232,10 @@
       "dividendYield": 0.0,
       "exDividendDate": null,
       "payoutRatio": 0.0,
-      "targetHighPrice": 67.9983,
-      "targetLowPrice": 59.270157,
-      "targetMeanPrice": 63.008545,
-      "targetMedianPrice": 61.756664,
+      "targetHighPrice": 68.024025,
+      "targetLowPrice": 59.292583,
+      "targetMeanPrice": 63.032383,
+      "targetMedianPrice": 61.78003,
       "recommendationMean": null,
       "recommendationKey": "none",
       "numberOfAnalystOpinions": 3,
@@ -54326,7 +54326,7 @@
       "changeRate": 0.0,
       "previousClose": 3.35,
       "open": 3.33,
-      "dayLow": 3.26,
+      "dayLow": 3.25,
       "dayHigh": 3.39,
       "fiftyTwoWeekLow": 3.22,
       "fiftyTwoWeekHigh": 8.3,
@@ -61886,7 +61886,7 @@
       "changeRate": -3.87,
       "previousClose": 5.43,
       "open": 5.3,
-      "dayLow": 5.15,
+      "dayLow": 5.12,
       "dayHigh": 5.49,
       "fiftyTwoWeekLow": 4.54,
       "fiftyTwoWeekHigh": 18.29,
@@ -62075,7 +62075,7 @@
       "changeRate": -9.83,
       "previousClose": 4.17,
       "open": 4.27,
-      "dayLow": 3.78,
+      "dayLow": 3.76,
       "dayHigh": 4.37,
       "fiftyTwoWeekLow": 1.58,
       "fiftyTwoWeekHigh": 40.42,
@@ -62265,7 +62265,7 @@
       "previousClose": 8.09,
       "open": 8.04,
       "dayLow": 7.64,
-      "dayHigh": 8.15,
+      "dayHigh": 8.18,
       "fiftyTwoWeekLow": 6.43,
       "fiftyTwoWeekHigh": 16.23,
       "fiftyDayAverage": 8.34,
@@ -68124,7 +68124,7 @@
       "previousClose": 16.5,
       "open": 16.48,
       "dayLow": 16.19,
-      "dayHigh": 16.89,
+      "dayHigh": 16.9,
       "fiftyTwoWeekLow": 15.41,
       "fiftyTwoWeekHigh": 52.6,
       "fiftyDayAverage": 21.36,
@@ -69258,7 +69258,7 @@
       "previousClose": 17.5,
       "open": 17.45,
       "dayLow": 17.14,
-      "dayHigh": 17.74,
+      "dayHigh": 17.75,
       "fiftyTwoWeekLow": 12.82,
       "fiftyTwoWeekHigh": 26.82,
       "fiftyDayAverage": 20.17,
@@ -69657,7 +69657,7 @@
       "description": "Osmanli Yatirim Menkul Degerler A.S., together with its subsidiaries, provides various investment banking services in Turkey. The company offers asset and portfolio management; custody and investment advisory services; online capital market trading platforms; financial planning and consulting; brokerage; and banking transactions, including ETF and online bank transfer transactions, credit card and bills payments, and portfolio and statements. It also provides investment products, such stocks, warrants, futures and options trading, foreign exchange, mutual and pension funds, government and private sector bonds and debentures, public bond offerings, and structured derivative instruments, as well as retirement products. The company was formerly known as Osmanli Menkul Degerler A.S. and changed its name to Osmanli Yatirim Menkul Degerler A.S. in June 2016. Osmanli Yatirim Menkul Degerler A.S. was incorporated in 1996 and is headquartered in Istanbul, Turkey.",
       "pe": 6.333333,
       "forwardPE": null,
-      "priceToBook": 0.6453995,
+      "priceToBook": 0.50778526,
       "pegRatio": 0.2,
       "priceToSales": 0.07407933,
       "enterpriseToRevenue": -0.005,
@@ -69676,7 +69676,7 @@
       "quickRatio": 1.671,
       "eps": 0.69,
       "forwardEps": null,
-      "bookValue": 6.771,
+      "bookValue": 8.606,
       "dividendRate": 0.2,
       "dividendYield": 4.56,
       "exDividendDate": 1800835200,
@@ -72281,7 +72281,7 @@
       "changeRate": -5.96,
       "previousClose": 25.52,
       "open": 26.18,
-      "dayLow": 23.8,
+      "dayLow": 23.76,
       "dayHigh": 26.42,
       "fiftyTwoWeekLow": 21.28,
       "fiftyTwoWeekHigh": 268.0,
@@ -72470,7 +72470,7 @@
       "changeRate": -1.12,
       "previousClose": 8.05,
       "open": 8.11,
-      "dayLow": 7.73,
+      "dayLow": 7.72,
       "dayHigh": 8.21,
       "fiftyTwoWeekLow": 6.18,
       "fiftyTwoWeekHigh": 30.0,
@@ -81542,7 +81542,7 @@
       "changeRate": -9.97,
       "previousClose": 55.45,
       "open": 51.15,
-      "dayLow": 49.94,
+      "dayLow": 49.92,
       "dayHigh": 54.0,
       "fiftyTwoWeekLow": 44.72,
       "fiftyTwoWeekHigh": 389.25,
@@ -85512,7 +85512,7 @@
       "previousClose": 110.8,
       "open": 108.0,
       "dayLow": 104.5,
-      "dayHigh": 117.8,
+      "dayHigh": 117.9,
       "fiftyTwoWeekLow": 78.05,
       "fiftyTwoWeekHigh": 280.75,
       "fiftyDayAverage": 111.44,
@@ -90993,7 +90993,7 @@
       "previousClose": 3.31,
       "open": 3.31,
       "dayLow": 3.22,
-      "dayHigh": 3.39,
+      "dayHigh": 3.4,
       "fiftyTwoWeekLow": 2.76,
       "fiftyTwoWeekHigh": 8.91,
       "fiftyDayAverage": 3.69,
