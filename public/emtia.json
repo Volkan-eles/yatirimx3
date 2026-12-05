@@ -1,275 +1,156 @@
 [
   {
-    "name": "ALTIN/GR (TL)",
-    "buy_price": "ALTIN/GR (TL)",
-    "sell_price": "6.207,42₺",
-    "change_rate": "1,40%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "GÜMÜŞ/ONS (TL)",
-    "buy_price": "GÜMÜŞ/ONS (TL)",
-    "sell_price": "2.356,32₺",
-    "change_rate": "0,67%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "HAM PETROL",
-    "buy_price": "HAM PETROL",
-    "sell_price": "83,06$",
-    "change_rate": "-1,53%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "PALADYUM",
-    "buy_price": "PALADYUM",
-    "sell_price": "966,50$",
-    "change_rate": "1,40%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "BAKIR",
-    "buy_price": "BAKIR",
-    "sell_price": "5,68$",
-    "change_rate": "-0,33%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "BENZİN",
-    "buy_price": "BENZİN",
-    "sell_price": "2,44$",
-    "change_rate": "-2,15%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "BRENT PETROL",
-    "buy_price": "BRENT PETROL",
-    "sell_price": "91,45$",
-    "change_rate": "-1,58%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "BUĞDAY",
-    "buy_price": "BUĞDAY",
-    "sell_price": "583,00$",
-    "change_rate": "-1,10%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "DOĞAL GAZ",
-    "buy_price": "DOĞAL GAZ",
-    "sell_price": "3,55$",
-    "change_rate": "-2,90%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "KALORİFER YAKITI",
-    "buy_price": "KALORİFER YAKITI",
-    "sell_price": "3,45$",
-    "change_rate": "-3,74%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "MISIR",
-    "buy_price": "MISIR",
-    "sell_price": "460,00$",
-    "change_rate": "-1,08%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "PAMUK",
-    "buy_price": "PAMUK",
-    "sell_price": "89,42$",
-    "change_rate": "0,86%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "PLATİN",
-    "buy_price": "PLATİN",
-    "sell_price": "1.362,20$",
-    "change_rate": "0,68%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "ŞEKER",
-    "buy_price": "ŞEKER",
-    "sell_price": "18,04$",
-    "change_rate": "-0,61%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "SOYA FASULYESİ",
-    "buy_price": "SOYA FASULYESİ",
-    "sell_price": "1.257,75$",
-    "change_rate": "-0,32%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "KAKAO",
-    "buy_price": "KAKAO",
-    "sell_price": "5.458,00$",
-    "change_rate": "1,75%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
-    "name": "KAHVE",
-    "buy_price": "KAHVE",
-    "sell_price": "267,35$",
-    "change_rate": "-1,60%",
-    "fetched_at": "2026-12-05 00:03:29"
-  },
-  {
     "name": "Altın (Gram)",
     "buy_price": "Altın (Gram)",
     "sell_price": "6.207,42",
     "change_rate": "1,40%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Altın (Ons)",
     "buy_price": "Altın (Ons)",
     "sell_price": "193.031,26",
     "change_rate": "1,40%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Cumhuriyet Altını",
     "buy_price": "Cumhuriyet Altını",
     "sell_price": "41.970,00",
     "change_rate": "2,20%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Çeyrek Altın",
     "buy_price": "Çeyrek Altın",
     "sell_price": "9.885,24",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Yarım Altın",
     "buy_price": "Yarım Altın",
     "sell_price": "19.708,69",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Ata Altın",
     "buy_price": "Ata Altın",
     "sell_price": "40.776,61",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Tam Altın",
     "buy_price": "Tam Altın",
-    "sell_price": "40.626,00",
-    "change_rate": "2,46%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "sell_price": "40.612,00",
+    "change_rate": "2,15%",
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "14 Ayar Bilezik Gramı",
     "buy_price": "14 Ayar Bilezik Gramı",
     "sell_price": "3.521,62",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "22 Ayar Bilezik Gramı",
     "buy_price": "22 Ayar Bilezik Gramı",
     "sell_price": "5.634,59",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Altın Sertifikası",
     "buy_price": "Altın Sertifikası",
     "sell_price": "68,31",
     "change_rate": "-0,89%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "22 Ayar Gram Altın",
     "buy_price": "22 Ayar Gram Altın",
     "sell_price": "5.634,59",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "18 Ayar Gram Altın",
     "buy_price": "18 Ayar Gram Altın",
     "sell_price": "4.510,14",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "14 Ayar Gram Altın",
     "buy_price": "14 Ayar Gram Altın",
     "sell_price": "3.521,62",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Gramse Altın",
     "buy_price": "Gramse Altın",
     "sell_price": "98.852,38",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Hamit Altın",
     "buy_price": "Hamit Altın",
     "sell_price": "39.540,95",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Has Altın",
     "buy_price": "Has Altın",
     "sell_price": "6.176,38",
     "change_rate": "1,40%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Kapalı Çarşı Altın",
     "buy_price": "Kapalı Çarşı Altın",
     "sell_price": "6.207,42",
     "change_rate": "1,40%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Ziynet Altın",
     "buy_price": "Ziynet Altın",
     "sell_price": "39.540,95",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Külçe Altın ($)",
     "buy_price": "Külçe Altın ($)",
     "sell_price": "120.750,00",
     "change_rate": "-0,21%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "2.5'luk Altın",
     "buy_price": "2.5'luk Altın",
     "sell_price": "98.852,38",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Reşat Altın",
     "buy_price": "Reşat Altın",
     "sell_price": "39.540,95",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   },
   {
     "name": "Beşli Altın",
     "buy_price": "Beşli Altın",
     "sell_price": "200.176,08",
     "change_rate": "-0,15%",
-    "fetched_at": "2026-12-05 00:03:30"
+    "fetched_at": "2026-12-05 08:16:32"
   }
 ]
