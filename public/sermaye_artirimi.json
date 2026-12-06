@@ -1,5 +1,14 @@
 [
   {
+    "code": "BUCIM",
+    "company": "BUCIM Bursa Çimento Fabrikası A.Ş.",
+    "type": "Bedelsiz",
+    "rate": "%100",
+    "date": "10.12.2026",
+    "status": "Onaylandı",
+    "description": "Bölünme Tarihi: 10.12.2026"
+  },
+  {
     "code": "HLGYO",
     "company": "HLGYO Halk Gayrimenkul Yatırım Ortaklığı A.Ş.",
     "type": "Bedelsiz",
@@ -27,15 +36,6 @@
     "description": "SPK Onayı Alındı"
   },
   {
-    "code": "BUCIM",
-    "company": "BUCIM Bursa Çimento Fabrikası A.Ş.",
-    "type": "Bedelsiz",
-    "rate": "%100",
-    "date": "19.11.2026",
-    "status": "Tamamlandı",
-    "description": "SPK Onayı Alındı"
-  },
-  {
     "code": "PKART",
     "company": "PKART Plastikkart Akıllı Kart İletişim Sistemleri San. ve Tic. A.Ş.",
     "type": "Bedelsiz",
@@ -43,15 +43,6 @@
     "date": "13.11.2026",
     "status": "Tamamlandı",
     "description": "SPK Onayı Alındı | Tutar: 277.250.000 TL"
-  },
-  {
-    "code": "FLAP",
-    "company": "FLAP Flap Kongre ve Turizm Hizmetleri A.Ş.",
-    "type": "Bedelsiz",
-    "rate": "%326,66",
-    "date": "23.11.2026",
-    "status": "Tamamlandı",
-    "description": "Bölünme Tarihi: 23.11.2026 | Tutar: 306.250.000 TL"
   },
   {
     "code": "LILAK",
@@ -310,9 +301,9 @@
     "company": "BUCIM Bursa Çimento Fabrikası A.Ş.",
     "type": "Bedelli",
     "rate": "%100",
-    "date": "19.11.2026",
-    "status": "Tamamlandı",
-    "description": "SPK Onayı Alındı | Tutar: 1 TL"
+    "date": "10.12.2026 Bitiş: 24.12.2026",
+    "status": "Onaylandı",
+    "description": "Bölünme Tarihi: 10.12.2026 Bitiş: 24.12.2026 | Tutar: 1 TL"
   },
   {
     "code": "CEMAS",
