@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-06T20:11:48.608930",
+  "last_update": "2026-12-07T02:04:44.076073",
   "source": "Yahoo Finance (yfinance)",
   "total_stocks": 498,
   "successful": 498,
@@ -2140,10 +2140,10 @@
       "dividendYield": 0.0,
       "exDividendDate": 1701129600,
       "payoutRatio": 0.0,
-      "targetHighPrice": 61.926365,
-      "targetLowPrice": 45.05589,
-      "targetMeanPrice": 52.013046,
-      "targetMedianPrice": 51.860146,
+      "targetHighPrice": 61.96719,
+      "targetLowPrice": 45.08559,
+      "targetMeanPrice": 52.047333,
+      "targetMedianPrice": 51.894333,
       "recommendationMean": null,
       "recommendationKey": "none",
       "numberOfAnalystOpinions": 6,
@@ -5164,10 +5164,10 @@
       "dividendYield": 1.25,
       "exDividendDate": 1790035200,
       "payoutRatio": 0.0866,
-      "targetHighPrice": 501.24924,
-      "targetLowPrice": 369.11224,
-      "targetMeanPrice": 425.35928,
-      "targetMedianPrice": 425.75024,
+      "targetHighPrice": 501.56018,
+      "targetLowPrice": 369.34122,
+      "targetMeanPrice": 425.62314,
+      "targetMedianPrice": 426.01434,
       "recommendationMean": null,
       "recommendationKey": "none",
       "numberOfAnalystOpinions": 11,
@@ -28421,7 +28421,7 @@
       "beta": 0.414,
       "historicalData": [
         {
-          "Close": 7.864226341247559,
+          "Close": 7.8642258644104,
           "Volume": 1398769
         },
         {
@@ -28433,7 +28433,7 @@
           "Volume": 858472
         },
         {
-          "Close": 7.6400909423828125,
+          "Close": 7.640091419219971,
           "Volume": 447992
         },
         {
@@ -45232,10 +45232,10 @@
       "dividendYield": 0.0,
       "exDividendDate": null,
       "payoutRatio": 0.0,
-      "targetHighPrice": 68.29712,
-      "targetLowPrice": 59.53062,
-      "targetMeanPrice": 63.285435,
-      "targetMedianPrice": 62.028053,
+      "targetHighPrice": 68.3593,
+      "targetLowPrice": 59.58482,
+      "targetMeanPrice": 63.343052,
+      "targetMedianPrice": 62.084526,
       "recommendationMean": null,
       "recommendationKey": "none",
       "numberOfAnalystOpinions": 3,
@@ -60583,9 +60583,9 @@
       "country": "Turkey",
       "phone": "90 444 99 11",
       "description": "Lokman Hekim Engürüsag Saglik, Turizm, Egitim Hizmetleri ve Insaat Taahhüt A.S., together with its subsidiaries, operates hospitals, medical centers, laboratories, and medical units in Turkey. The company offers health care; e-health; imaging and diagnostic; and logistics and support services. It is also involved in the insurance and brokerage; construction and tourism; production of milk; raising of livestock; sale of feeds; and hospital rental businesses. Lokman Hekim Engürüsag Saglik, Turizm, Egitim Hizmetleri ve Insaat Taahhüt A.S. was incorporated in 1996 and is based in Ankara, Turkey.",
-      "pe": 14.413793,
+      "pe": 2.0847878,
       "forwardPE": null,
-      "priceToBook": 0.6574394,
+      "priceToBook": 0.49705687,
       "pegRatio": 0.03,
       "priceToSales": 0.39328647,
       "enterpriseToRevenue": 0.829,
@@ -60602,9 +60602,9 @@
       "debtToEquity": 55.798,
       "currentRatio": 1.15,
       "quickRatio": 0.734,
-      "eps": 0.58,
+      "eps": 4.01,
       "forwardEps": null,
-      "bookValue": 12.716,
+      "bookValue": 16.819,
       "dividendRate": 0.46,
       "dividendYield": 5.54,
       "exDividendDate": 1790553600,
@@ -64193,7 +64193,7 @@
       "debtToEquity": null,
       "currentRatio": 0.466,
       "quickRatio": 0.358,
-      "eps": -1.32,
+      "eps": -1.35,
       "forwardEps": null,
       "bookValue": 15.17,
       "dividendRate": null,
@@ -70197,10 +70197,10 @@
       "symbol": "OYAKC.IS",
       "name": "OYAK Çimento Fabrikalari A.S.",
       "shortName": "OYAK CIMENTO",
-      "price": 17.84,
+      "price": 17.34,
       "change": -0.15,
       "changeRate": -0.83,
-      "previousClose": 17.99,
+      "previousClose": 17.49,
       "open": 17.88,
       "dayLow": 17.52,
       "dayHigh": 18.04,
@@ -70258,123 +70258,123 @@
       "beta": -0.589,
       "historicalData": [
         {
-          "Close": 18.260000228881836,
+          "Close": 17.74822998046875,
           "Volume": 10735789
         },
         {
-          "Close": 18.6299991607666,
+          "Close": 18.107858657836914,
           "Volume": 6593264
         },
         {
-          "Close": 17.920000076293945,
+          "Close": 17.41775894165039,
           "Volume": 13566123
         },
         {
-          "Close": 18.299999237060547,
+          "Close": 17.787107467651367,
           "Volume": 4672927
         },
         {
-          "Close": 17.8799991607666,
+          "Close": 17.378877639770508,
           "Volume": 7644941
         },
         {
-          "Close": 18.520000457763672,
+          "Close": 18.00094223022461,
           "Volume": 8383071
         },
         {
-          "Close": 18.68000030517578,
+          "Close": 18.156457901000977,
           "Volume": 5933213
         },
         {
-          "Close": 19.329999923706055,
+          "Close": 18.788240432739258,
           "Volume": 12588183
         },
         {
-          "Close": 19.459999084472656,
+          "Close": 18.914596557617188,
           "Volume": 11980130
         },
         {
-          "Close": 19.489999771118164,
+          "Close": 18.943756103515625,
           "Volume": 10105050
         },
         {
-          "Close": 19.770000457763672,
+          "Close": 19.215909957885742,
           "Volume": 15872328
         },
         {
-          "Close": 19.600000381469727,
+          "Close": 19.050674438476562,
           "Volume": 13998060
         },
         {
-          "Close": 19.280000686645508,
+          "Close": 18.739643096923828,
           "Volume": 10018605
         },
         {
-          "Close": 19.8799991607666,
+          "Close": 19.322824478149414,
           "Volume": 11260458
         },
         {
-          "Close": 19.600000381469727,
+          "Close": 19.050674438476562,
           "Volume": 8990672
         },
         {
-          "Close": 19.649999618530273,
+          "Close": 19.099271774291992,
           "Volume": 6103882
         },
         {
-          "Close": 19.5,
+          "Close": 18.953475952148438,
           "Volume": 7075099
         },
         {
-          "Close": 18.790000915527344,
+          "Close": 18.263376235961914,
           "Volume": 7132609
         },
         {
-          "Close": 18.8700008392334,
+          "Close": 18.34113311767578,
           "Volume": 6618315
         },
         {
-          "Close": 18.260000228881836,
+          "Close": 17.74822998046875,
           "Volume": 4816194
         },
         {
-          "Close": 18.420000076293945,
+          "Close": 17.903745651245117,
           "Volume": 5263980
         },
         {
-          "Close": 18.309999465942383,
+          "Close": 17.79682731628418,
           "Volume": 3796730
         },
         {
-          "Close": 17.700000762939453,
+          "Close": 17.20392417907715,
           "Volume": 5401919
         },
         {
-          "Close": 18.280000686645508,
+          "Close": 17.767669677734375,
           "Volume": 10506753
         },
         {
-          "Close": 18.6299991607666,
+          "Close": 18.107858657836914,
           "Volume": 11092859
         },
         {
-          "Close": 18.34000015258789,
+          "Close": 17.825986862182617,
           "Volume": 9949471
         },
         {
-          "Close": 18.950000762939453,
+          "Close": 18.41889190673828,
           "Volume": 6736333
         },
         {
-          "Close": 18.5,
+          "Close": 17.981502532958984,
           "Volume": 6224453
         },
         {
-          "Close": 17.989999771118164,
+          "Close": 17.485795974731445,
           "Volume": 7845866
         },
         {
-          "Close": 17.84000015258789,
+          "Close": 17.34000015258789,
           "Volume": 13230454
         }
       ],
@@ -83427,10 +83427,10 @@
       "symbol": "SUMAS.IS",
       "name": "Sumas Suni Tahta ve Mobilya Sanayi A.S.",
       "shortName": "SUMAS SUNI TAHTA",
-      "price": 152.0,
-      "change": -1.5,
+      "price": 149.83,
+      "change": -1.48,
       "changeRate": -0.98,
-      "previousClose": 153.5,
+      "previousClose": 151.31,
       "open": 150.1,
       "dayLow": 150.1,
       "dayHigh": 152.0,
@@ -83488,123 +83488,123 @@
       "beta": -0.098,
       "historicalData": [
         {
-          "Close": 156.6999969482422,
+          "Close": 154.46405029296875,
           "Volume": 11653
         },
         {
-          "Close": 155.89999389648438,
+          "Close": 153.6754608154297,
           "Volume": 3469
         },
         {
-          "Close": 166.39999389648438,
+          "Close": 164.025634765625,
           "Volume": 4329
         },
         {
-          "Close": 170.3000030517578,
+          "Close": 167.8699951171875,
           "Volume": 2141
         },
         {
-          "Close": 159.0,
+          "Close": 156.73123168945312,
           "Volume": 4123
         },
         {
-          "Close": 156.6999969482422,
+          "Close": 154.46405029296875,
           "Volume": 4397
         },
         {
-          "Close": 161.5,
+          "Close": 159.195556640625,
           "Volume": 2245
         },
         {
-          "Close": 166.39999389648438,
+          "Close": 164.025634765625,
           "Volume": 5656
         },
         {
-          "Close": 172.60000610351562,
+          "Close": 170.13717651367188,
           "Volume": 2477
         },
         {
-          "Close": 171.5,
+          "Close": 169.05287170410156,
           "Volume": 2422
         },
         {
-          "Close": 179.89999389648438,
+          "Close": 177.3330078125,
           "Volume": 2796
         },
         {
-          "Close": 179.0,
+          "Close": 176.4458465576172,
           "Volume": 2359
         },
         {
-          "Close": 177.89999389648438,
+          "Close": 175.36154174804688,
           "Volume": 5428
         },
         {
-          "Close": 176.89999389648438,
+          "Close": 174.3758087158203,
           "Volume": 1582
         },
         {
-          "Close": 170.0,
+          "Close": 167.5742645263672,
           "Volume": 2193
         },
         {
-          "Close": 168.0,
+          "Close": 165.60281372070312,
           "Volume": 3100
         },
         {
-          "Close": 175.1999969482422,
+          "Close": 172.7000732421875,
           "Volume": 4478
         },
         {
-          "Close": 164.89999389648438,
+          "Close": 162.5470428466797,
           "Volume": 3052
         },
         {
-          "Close": 163.39999389648438,
+          "Close": 161.0684356689453,
           "Volume": 4449
         },
         {
-          "Close": 154.5,
+          "Close": 152.29544067382812,
           "Volume": 5322
         },
         {
-          "Close": 156.10000610351562,
+          "Close": 153.87261962890625,
           "Volume": 6284
         },
         {
-          "Close": 154.0,
+          "Close": 151.80258178710938,
           "Volume": 1818
         },
         {
-          "Close": 149.8000030517578,
+          "Close": 147.66250610351562,
           "Volume": 1430
         },
         {
-          "Close": 150.0,
+          "Close": 147.85964965820312,
           "Volume": 2837
         },
         {
-          "Close": 153.5,
+          "Close": 151.30970764160156,
           "Volume": 1999
         },
         {
-          "Close": 148.5,
+          "Close": 146.3810577392578,
           "Volume": 2797
         },
         {
-          "Close": 153.8000030517578,
+          "Close": 151.60543823242188,
           "Volume": 1290
         },
         {
-          "Close": 151.0,
+          "Close": 148.8453826904297,
           "Volume": 2705
         },
         {
-          "Close": 153.5,
+          "Close": 151.30970764160156,
           "Volume": 906
         },
         {
-          "Close": 152.0,
+          "Close": 149.83111572265625,
           "Volume": 2669
         }
       ],
