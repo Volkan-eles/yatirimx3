@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-20T19:34:05.060561",
+  "last_update": "2026-12-20T22:48:09.173210",
   "source": "Yahoo Finance (yfinance)",
   "total_stocks": 498,
   "successful": 498,
@@ -2140,10 +2140,10 @@
       "dividendYield": 0.0,
       "exDividendDate": 1701129600,
       "payoutRatio": 0.0,
-      "targetHighPrice": 62.451244,
-      "targetLowPrice": 45.43778,
-      "targetMeanPrice": 52.4539,
-      "targetMedianPrice": 52.299706,
+      "targetHighPrice": 62.443466,
+      "targetLowPrice": 45.432117,
+      "targetMeanPrice": 52.44737,
+      "targetMedianPrice": 52.293194,
       "recommendationMean": null,
       "recommendationKey": "none",
       "numberOfAnalystOpinions": 6,
@@ -5164,10 +5164,10 @@
       "dividendYield": 1.27,
       "exDividendDate": 1790035200,
       "payoutRatio": 0.0866,
-      "targetHighPrice": 497.99176,
-      "targetLowPrice": 366.71347,
-      "targetMeanPrice": 424.717,
-      "targetMedianPrice": 422.98343,
+      "targetHighPrice": 498.53436,
+      "targetLowPrice": 367.11304,
+      "targetMeanPrice": 425.17978,
+      "targetMedianPrice": 423.4443,
       "recommendationMean": 1.16667,
       "recommendationKey": "strong_buy",
       "numberOfAnalystOpinions": 11,
@@ -19477,10 +19477,10 @@
       "symbol": "BEGYO.IS",
       "name": "Bati Ege Gayrimenkul Yatirim Ortakligi A.S.",
       "shortName": "BATI EGE GMYO",
-      "price": 2.35,
+      "price": 2.33,
       "change": 0.02,
       "changeRate": 0.86,
-      "previousClose": 2.33,
+      "previousClose": 2.31,
       "open": 2.33,
       "dayLow": 2.28,
       "dayHigh": 2.35,
@@ -19538,123 +19538,123 @@
       "beta": -0.736,
       "historicalData": [
         {
-          "Close": 3.0399999618530273,
+          "Close": 3.016191005706787,
           "Volume": 4983819
         },
         {
-          "Close": 2.9700000286102295,
+          "Close": 2.9467391967773438,
           "Volume": 4141605
         },
         {
-          "Close": 2.880000114440918,
+          "Close": 2.8574440479278564,
           "Volume": 4964901
         },
         {
-          "Close": 2.880000114440918,
+          "Close": 2.8574440479278564,
           "Volume": 2947084
         },
         {
-          "Close": 2.9000000953674316,
+          "Close": 2.8772873878479004,
           "Volume": 2815654
         },
         {
-          "Close": 2.9000000953674316,
+          "Close": 2.8772873878479004,
           "Volume": 3946501
         },
         {
-          "Close": 2.859999895095825,
+          "Close": 2.8376004695892334,
           "Volume": 3937011
         },
         {
-          "Close": 2.7899999618530273,
+          "Close": 2.768148899078369,
           "Volume": 3645808
         },
         {
-          "Close": 2.7799999713897705,
+          "Close": 2.7582271099090576,
           "Volume": 2446116
         },
         {
-          "Close": 2.7100000381469727,
+          "Close": 2.6887755393981934,
           "Volume": 3183028
         },
         {
-          "Close": 2.5999999046325684,
+          "Close": 2.579636812210083,
           "Volume": 3569766
         },
         {
-          "Close": 2.5999999046325684,
+          "Close": 2.579636812210083,
           "Volume": 1986891
         },
         {
-          "Close": 2.5199999809265137,
+          "Close": 2.5002634525299072,
           "Volume": 2175221
         },
         {
-          "Close": 2.559999942779541,
+          "Close": 2.539950132369995,
           "Volume": 1412591
         },
         {
-          "Close": 2.569999933242798,
+          "Close": 2.5498719215393066,
           "Volume": 2002092
         },
         {
-          "Close": 2.549999952316284,
+          "Close": 2.5300285816192627,
           "Volume": 2544916
         },
         {
-          "Close": 2.6500000953674316,
+          "Close": 2.6292455196380615,
           "Volume": 2069615
         },
         {
-          "Close": 2.5999999046325684,
+          "Close": 2.579636812210083,
           "Volume": 1139639
         },
         {
-          "Close": 2.5799999237060547,
+          "Close": 2.559793472290039,
           "Volume": 1083924
         },
         {
-          "Close": 2.5399999618530273,
+          "Close": 2.520106792449951,
           "Volume": 1299845
         },
         {
-          "Close": 2.440000057220459,
+          "Close": 2.4208900928497314,
           "Volume": 2295453
         },
         {
-          "Close": 2.440000057220459,
+          "Close": 2.4208900928497314,
           "Volume": 1055071
         },
         {
-          "Close": 2.430000066757202,
+          "Close": 2.410968542098999,
           "Volume": 1267545
         },
         {
-          "Close": 2.4200000762939453,
+          "Close": 2.4010467529296875,
           "Volume": 1670073
         },
         {
-          "Close": 2.4000000953674316,
+          "Close": 2.3812034130096436,
           "Volume": 1571786
         },
         {
-          "Close": 2.430000066757202,
+          "Close": 2.410968542098999,
           "Volume": 2404620
         },
         {
-          "Close": 2.430000066757202,
+          "Close": 2.410968542098999,
           "Volume": 2201152
         },
         {
-          "Close": 2.380000114440918,
+          "Close": 2.3613600730895996,
           "Volume": 1713279
         },
         {
-          "Close": 2.3299999237060547,
+          "Close": 2.3117516040802,
           "Volume": 2260870
         },
         {
-          "Close": 2.3499999046325684,
+          "Close": 2.331594944000244,
           "Volume": 2135047
         }
       ],
@@ -45232,10 +45232,10 @@
       "dividendYield": 0.0,
       "exDividendDate": null,
       "payoutRatio": 0.0,
-      "targetHighPrice": 68.87171,
-      "targetLowPrice": 60.031464,
-      "targetMeanPrice": 63.817867,
-      "targetMedianPrice": 62.549908,
+      "targetHighPrice": 68.86461,
+      "targetLowPrice": 60.02527,
+      "targetMeanPrice": 63.811283,
+      "targetMedianPrice": 62.543453,
       "recommendationMean": null,
       "recommendationKey": "none",
       "numberOfAnalystOpinions": 3,
